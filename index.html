@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@thesyncoder — Learn to Code Smarter</title>
+  <meta name="description" content="Daily programming tips, notes & cheatsheets by @thesyncoder" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-at">@</span>thesyncoder
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#cheatsheets" class="nav-link">Cheatsheets</a></li>
+        <li><a href="#notes" class="nav-link">Notes</a></li>
+        <li><a href="#tips" class="nav-link">Tips</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <!-- Grid background is via CSS -->
+    <div class="hero-glow hero-glow--yellow"></div>
+    <div class="hero-glow hero-glow--blue"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>New cheatsheets every week</span>
+      </div>
+
+      <h1 class="hero-title">
+        Learn to Code<br />
+        <span class="gradient-text">Smarter</span> 🚀
+      </h1>
+
+      <p class="hero-sub">
+        Daily programming tips, notes &amp; cheatsheets<br />
+        to level up your dev skills — one post at a time.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#notes" class="btn btn--primary">Explore Notes</a>
+        <a href="https://instagram.com/thesyncoder" target="_blank" rel="noopener" class="btn btn--outline">Follow Page</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Cheatsheets</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100+</span>
+          <span class="stat-label">Daily Tips</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Topics</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating code snippet decoration -->
+    <div class="hero-code-card">
+      <div class="code-header">
+        <span class="dot dot--red"></span>
+        <span class="dot dot--yellow"></span>
+        <span class="dot dot--green"></span>
+        <span class="code-file">tip_of_the_day.js</span>
+      </div>
+      <pre class="code-body"><code><span class="c-comment">// 💡 Did you know?</span>
+<span class="c-key">const</span> <span class="c-var">arr</span> = [<span class="c-num">1</span>, <span class="c-num">2</span>, <span class="c-num">3</span>];
+
+<span class="c-comment">// Unique values made easy</span>
+<span class="c-key">const</span> <span class="c-var">unique</span> = [
+  ...<span class="c-key">new</span> <span class="c-fn">Set</span>(arr)
+];
+
+<span class="c-comment">// ✅ Clean &amp; modern</span></code></pre>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What's inside</span>
+        <h2 class="section-title">Everything You Need to <span class="gradient-text">Level Up</span></h2>
+        <p class="section-sub">Structured learning content designed for developers at every stage.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card fade-in" data-glow="yellow">
+          <div class="feature-icon feature-icon--yellow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+          </div>
+          <h3 class="feature-title">Programming Tips</h3>
+          <p class="feature-desc">Short, powerful tips that make you write better code in minutes. Updated daily.</p>
+          <a href="#tips" class="feature-link">Browse Tips →</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card fade-in" data-glow="blue">
+          <div class="feature-icon feature-icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          </div>
+          <h3 class="feature-title">Daily Notes</h3>
+          <p class="feature-desc">Structured notes on HTML, CSS, JS, React and more — perfect for quick revision.</p>
+          <a href="#notes" class="feature-link">Read Notes →</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card fade-in" data-glow="green">
+          <div class="feature-icon feature-icon--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="feature-title">Cheatsheets</h3>
+          <p class="feature-desc">Visual reference cards for languages and frameworks — save and revisit anytime.</p>
+          <a href="#cheatsheets" class="feature-link">View Sheets →</a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card fade-in" data-glow="orange">
+          <div class="feature-icon feature-icon--orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+          </div>
+          <h3 class="feature-title">Projects</h3>
+          <p class="feature-desc">Real-world mini projects with source code walkthroughs for hands-on practice.</p>
+          <a href="#contact" class="feature-link">See Projects →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHEATSHEETS SECTION ===== -->
+  <section class="cheatsheets section" id="cheatsheets">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reference Cards</span>
+        <h2 class="section-title">Cheat<span class="gradient-text">sheets</span></h2>
+        <p class="section-sub">Save these for your next project sprint.</p>
+      </div>
+
+      <div class="cards-grid" id="cheatsheetsGrid">
+
+        <div class="post-card fade-in">
+          <div class="post-card__badge post-card__badge--yellow">JavaScript</div>
+          <div class="post-card__body">
+            <h4>Array Methods Cheatsheet</h4>
+            <p>map, filter, reduce, find, some, every — with one-liner examples for each.</p>
+          </div>
+          <div class="post-card__footer">
+            <span class="post-card__tag">JS</span>
+            <button class="btn-view" onclick="openModal('array-methods')">View More →</button>
+          </div>
+        </div>
+
+        <div class="post-card fade-in">
+          <div class="post-card__badge post-card__badge--blue">CSS</div>
+          <div class="post-card__body">
+            <h4>Flexbox Complete Guide</h4>
+            <p>All flex properties at a glance — container & item properties with visual examples.</p>
+          </div>
+          <div class="post-card__footer">
+            <span class="post-card__tag">CSS</span>
+            <button class="btn-view" onclick="openModal('flexbox')">View More →</button>
+          </div>
+        </div>
+
+        <div class="post-card fade-in">
+          <div class="post-card__badge post-card__badge--green">Git</div>
+          <div class="post-card__body">
+            <h4>Git Commands You Must Know</h4>
+            <p>From init to rebase — the essential Git workflow commands in one card.</p>
+          </div>
+          <div class="post-card__footer">
+            <span class="post-card__tag">Git</span>
+            <button class="btn-view" onclick="openModal('git')">View More →</button>
+          </div>
+        </div>
+
+        <div class="post-card fade-in">
+          <div class="post-card__badge post-card__badge--orange">React</div>
+          <div class="post-card__body">
+            <h4>React Hooks Quick Reference</h4>
+            <p>useState, useEffect, useRef, useMemo, useCallback — syntax + use cases.</p>
+          </div>
+          <div class="post-card__footer">
+            <span class="post-card__tag">React</span>
+            <button class="btn-view" onclick="openModal('react-hooks')">View More →</button>
+          </div>
+        </div>
+
+        <div class="post-card fade-in">
+          <div class="post-card__badge post-card__badge--yellow">HTML</div>
+          <div class="post-card__body">
+            <h4>Semantic HTML Elements</h4>
+            <p>All semantic tags explained — when to use header, main, section, article &amp; more.</p>
+          </div>
+          <div class="post-card__footer">
+            <span class="post-card__tag">HTML</span>
+            <button class="btn-view" onclick="openModal('html-semantic')">View More →</button>
+          </div>
+        </div>
+
+        <div class="post-card fade-in">
+          <div class="post-card__badge post-card__badge--blue">Python</div>
+          <div class="post-card__body">
+            <h4>Python List Comprehensions</h4>
+            <p>Transform loops into one-liners — with nested, conditional &amp; dictionary examples.</p>
+          </div>
+          <div class="post-card__footer">
+            <span class="post-card__tag">Python</span>
+            <button class="btn-view" onclick="openModal('python-lists')">View More →</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOTES SECTION ===== -->
+  <section class="notes section" id="notes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Study Material</span>
+        <h2 class="section-title">Developer <span class="gradient-text">Notes</span></h2>
+        <p class="section-sub">Click any topic to expand the notes.</p>
+      </div>
+
+      <div class="notes-grid">
+        <div class="notes-list">
+
+          <div class="note-item fade-in">
+            <button class="note-toggle" aria-expanded="false">
+              <span class="note-icon note-icon--orange">&#60;/&#62;</span>
+              <span class="note-label">HTML Fundamentals</span>
+              <span class="note-arrow">▾</span>
+            </button>
+            <div class="note-content">
+              <ul>
+                <li>Structure: DOCTYPE, html, head, body</li>
+                <li>Semantic tags: header, nav, main, section, footer</li>
+                <li>Forms: input types, labels, validation</li>
+                <li>Accessibility: alt text, ARIA roles, tab index</li>
+                <li>Meta tags: SEO basics, Open Graph</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="note-item fade-in">
+            <button class="note-toggle" aria-expanded="false">
+              <span class="note-icon note-icon--blue">#</span>
+              <span class="note-label">CSS Mastery</span>
+              <span class="note-arrow">▾</span>
+            </button>
+            <div class="note-content">
+              <ul>
+                <li>Box model: margin, border, padding, content</li>
+                <li>Flexbox & Grid layout systems</li>
+                <li>Custom properties (CSS variables)</li>
+                <li>Animations, transitions & transforms</li>
+                <li>Responsive design with media queries</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="note-item fade-in">
+            <button class="note-toggle" aria-expanded="false">
+              <span class="note-icon note-icon--yellow">JS</span>
+              <span class="note-label">JavaScript Deep Dive</span>
+              <span class="note-arrow">▾</span>
+            </button>
+            <div class="note-content">
+              <ul>
+                <li>Scope, closures & hoisting explained</li>
+                <li>Promises, async/await & event loop</li>
+                <li>ES6+ features: destructuring, spread, modules</li>
+                <li>DOM manipulation & event delegation</li>
+                <li>Error handling with try/catch/finally</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="note-item fade-in">
+            <button class="note-toggle" aria-expanded="false">
+              <span class="note-icon note-icon--green">⚛</span>
+              <span class="note-label">React Essentials</span>
+              <span class="note-arrow">▾</span>
+            </button>
+            <div class="note-content">
+              <ul>
+                <li>Components: functional vs class (2024 way)</li>
+                <li>Hooks: useState, useEffect, useContext</li>
+                <li>State management: lifting state, Context API</li>
+                <li>React Router v6 — navigation & params</li>
+                <li>Performance: memo, useMemo, useCallback</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="note-item fade-in">
+            <button class="note-toggle" aria-expanded="false">
+              <span class="note-icon note-icon--orange">Py</span>
+              <span class="note-label">Python for Web Devs</span>
+              <span class="note-arrow">▾</span>
+            </button>
+            <div class="note-content">
+              <ul>
+                <li>Data types: lists, dicts, tuples, sets</li>
+                <li>Functions: args, kwargs, decorators</li>
+                <li>OOP: classes, inheritance, dunder methods</li>
+                <li>File I/O and working with JSON/CSV</li>
+                <li>Virtual environments & pip packages</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Side widget -->
+        <div class="notes-sidebar">
+          <div class="sidebar-card">
+            <h3>🔥 Popular Topics</h3>
+            <div class="topic-pills">
+              <span class="pill pill--yellow">JavaScript</span>
+              <span class="pill pill--blue">CSS Grid</span>
+              <span class="pill pill--green">Git</span>
+              <span class="pill pill--orange">React Hooks</span>
+              <span class="pill pill--yellow">Async/Await</span>
+              <span class="pill pill--blue">Flexbox</span>
+              <span class="pill pill--green">Python</span>
+              <span class="pill pill--orange">TypeScript</span>
+            </div>
+          </div>
+
+          <div class="sidebar-card sidebar-card--cta">
+            <div class="sidebar-cta-icon">📚</div>
+            <h3>Get Weekly Notes</h3>
+            <p>Follow <strong>@thesyncoder</strong> on Instagram for daily visual summaries.</p>
+            <a href="https://instagram.com/thesyncoder" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Follow Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIPS SECTION ===== -->
+  <section class="tips section" id="tips">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quick Wins</span>
+        <h2 class="section-title">Coding <span class="gradient-text">Tips</span></h2>
+        <p class="section-sub">Bite-sized wisdom for your daily dev workflow.</p>
+      </div>
+
+      <div class="tips-grid">
+
+        <div class="tip-card fade-in" data-accent="yellow">
+          <div class="tip-num">01</div>
+          <h4>Use <code>console.table()</code></h4>
+          <p>Instead of <code>console.log()</code> for arrays/objects — renders a clean table in DevTools.</p>
+        </div>
+
+        <div class="tip-card fade-in" data-accent="blue">
+          <div class="tip-num">02</div>
+          <h4>Optional Chaining <code>?.</code></h4>
+          <p>Access nested object properties safely without checking every level for null or undefined.</p>
+        </div>
+
+        <div class="tip-card fade-in" data-accent="green">
+          <div class="tip-num">03</div>
+          <h4>CSS <code>:is()</code> Selector</h4>
+          <p>Group selectors cleanly: <code>:is(h1, h2, h3) { }</code> instead of listing each separately.</p>
+        </div>
+
+        <div class="tip-card fade-in" data-accent="orange">
+          <div class="tip-num">04</div>
+          <h4>Nullish Coalescing <code>??</code></h4>
+          <p>Use <code>??</code> instead of <code>||</code> when you only want to fall back on <code>null</code> or <code>undefined</code>.</p>
+        </div>
+
+        <div class="tip-card fade-in" data-accent="yellow">
+          <div class="tip-num">05</div>
+          <h4>Destructure in Params</h4>
+          <p>Destructure objects directly in function parameters for cleaner, more readable function signatures.</p>
+        </div>
+
+        <div class="tip-card fade-in" data-accent="blue">
+          <div class="tip-num">06</div>
+          <h4>CSS <code>clamp()</code> for Fluid Type</h4>
+          <p>Use <code>clamp(min, preferred, max)</code> for fluid font sizes without media queries.</p>
+        </div>
+
+        <div class="tip-card fade-in" data-accent="green">
+          <div class="tip-num">07</div>
+          <h4>Array <code>.at()</code> Method</h4>
+          <p>Use <code>arr.at(-1)</code> to get the last element cleanly — no more <code>arr[arr.length - 1]</code>.</p>
+        </div>
+
+        <div class="tip-card fade-in" data-accent="orange">
+          <div class="tip-num">08</div>
+          <h4>Git Stash Pro Tip</h4>
+          <p>Use <code>git stash push -m "wip: feature"</code> to name your stashes and find them easily later.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Say Hello</span>
+        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+        <p class="section-sub">Have a question, collaboration idea, or just want to connect?</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-info__item">
+            <div class="ci-icon ci-icon--yellow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <span>thesyncoder@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="contact-info__item">
+            <div class="ci-icon ci-icon--blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div>
+              <strong>Instagram</strong>
+              <span>@thesyncoder</span>
+            </div>
+          </div>
+
+          <div class="contact-info__item">
+            <div class="ci-icon ci-icon--green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            </div>
+            <div>
+              <strong>GitHub</strong>
+              <span>@The-SynCoder</span>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <a href="https://instagram.com/thesyncoder" target="_blank" rel="noopener" class="social-btn social-btn--ig" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://github.com/The-SynCoder" target="_blank" rel="noopener" class="social-btn social-btn--gh" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            </a>
+            <a href="https://x.com/the_syncoder" target="_blank" rel="noopener" class="social-btn social-btn--tw" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Working FormSubmit form -->
+        <form
+          class="contact-form"
+          id="contactForm"
+          action="https://formsubmit.co/thesyncoder@gmail.com"
+          method="POST"
+          novalidate
+        >
+          <!-- FormSubmit hidden fields -->
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="thank-you.html" />
+          <input type="hidden" name="_subject" value="New message from @thesyncoder portfolio" />
+          <input type="text" name="_honey" style="display:none" />
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="John Doe"
+              autocomplete="name"
+            />
+            <span class="form-error" id="nameError">Please enter your name.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="john@example.com"
+              autocomplete="email"
+            />
+            <span class="form-error" id="emailError">Please enter a valid email.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Hey! I wanted to say..."
+            ></textarea>
+            <span class="form-error" id="messageError">Please enter a message (min 10 chars).</span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span class="btn-text">Send Message 🚀</span>
+            <span class="btn-loader" style="display:none">Sending...</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-at">@</span>thesyncoder
+          </a>
+          <p>Programming education for everyone.<br />Learn smarter, build faster.</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#cheatsheets">Cheatsheets</a></li>
+              <li><a href="#notes">Notes</a></li>
+              <li><a href="#tips">Tips</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Topics</h4>
+            <ul>
+              <li><a href="#notes">HTML & CSS</a></li>
+              <li><a href="#notes">JavaScript</a></li>
+              <li><a href="#notes">React</a></li>
+              <li><a href="#notes">Python</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="https://instagram.com/thesyncoder" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://github.com/thesyncoder" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://twitter.com/thesyncoder" target="_blank" rel="noopener">Twitter/X</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 <strong>@thesyncoder</strong>. All rights reserved.</p>
+        <p class="footer-follow">Follow <strong>@thesyncoder</strong> for daily coding content 🚀</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL (Cheatsheet Detail) ===== -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
