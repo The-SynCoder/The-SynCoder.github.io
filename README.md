@@ -1,1 +1,1 @@
-# The-SynCoder.github.io
+# the-syncoder.github.io
